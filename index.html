@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102d50">
+  <title>ハウステンボス アトラクションマップ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>ハウステンボス MAP</h1>
+  <p>アトラクション・園内マップ</p>
+</header>
+
+<main>
+  <div class="toolbar">
+    <button id="fitBtn">全体表示</button>
+    <button id="minusBtn">－</button>
+    <span id="zoomLabel">100%</span>
+    <button id="plusBtn">＋</button>
+    <button id="resetBtn">位置リセット</button>
+  </div>
+
+  <div id="mapViewport">
+    <img
+      id="mapImage"
+      src="map.jpeg"
+      alt="ハウステンボス園内マップ"
+    >
+    <div class="hint">
+      2本指で拡大・縮小できます
+    </div>
+  </div>
+</main>
+
+<footer>
+  HUIS TEN BOSCH MAP
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
